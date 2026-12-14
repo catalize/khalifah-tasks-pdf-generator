@@ -1,6 +1,6 @@
 {
   "name": "khalifah-tasks-pdf-generator",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "description": "PDF Generator for Task Submissions",
   "main": "index.js",
   "scripts": {
@@ -9,6 +9,7 @@
   "dependencies": {
     "@google-cloud/storage": "^7.18.0",
     "axios": "^1.13.2",
-    "puppeteer": "^24.35.0"
+    "puppeteer": "^24.35.0",
+    "sharp": "^0.33.5"
   }
 }
